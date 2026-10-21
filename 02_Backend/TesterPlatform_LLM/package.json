@@ -1,0 +1,20 @@
+{
+  "name": "testerplatform_llm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Openrouter.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^2.21.0",
+    "@openrouter/sdk": "^1.2.106",
+    "dotenv": "^17.4.2",
+    "openai": "^7.10.0",
+    "readline-sync": "^1.4.10"
+  }
+}
